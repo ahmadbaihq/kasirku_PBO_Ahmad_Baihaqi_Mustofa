@@ -175,7 +175,7 @@ class _FormProdukScreenState extends State<FormProdukScreen> {
             ),
             const SizedBox(height: 12),
             DropdownButtonFormField<String>(
-              value: _jenis,
+              initialValue: _jenis,
               decoration: const InputDecoration(labelText: 'Jenis produk'),
               items: const [
                 DropdownMenuItem(

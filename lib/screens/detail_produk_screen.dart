@@ -48,10 +48,10 @@ class DetailProdukScreen extends StatelessWidget {
           _InfoRow(label: 'Harga', value: formatRupiah(produk.harga)),
           _InfoRow(label: 'Stok', value: '${produk.stok}'),
           _InfoRow(label: 'Pajak contoh', value: formatRupiah(pajak)),
-          if (produk is ProdukMinuman)
+          if (produk case final ProdukMinuman minuman)
             _InfoRow(
               label: 'Penyajian',
-              value: produk.dingin ? 'Dingin' : 'Tidak ditandai dingin',
+              value: minuman.dingin ? 'Dingin' : 'Tidak ditandai dingin',
             ),
           if (produk.catatan != null)
             _InfoRow(label: 'Catatan', value: produk.catatan!),

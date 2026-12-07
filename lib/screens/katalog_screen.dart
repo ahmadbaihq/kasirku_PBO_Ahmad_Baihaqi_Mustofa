@@ -108,7 +108,8 @@ class _KatalogScreenState extends State<KatalogScreen> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
                 child: DropdownButtonFormField<String>(
-                  value: _kategoriDipilih,
+                  key: ValueKey(_kategoriDipilih),
+                  initialValue: _kategoriDipilih,
                   decoration: const InputDecoration(
                     labelText: 'Filter kategori',
                     prefixIcon: Icon(Icons.filter_list),

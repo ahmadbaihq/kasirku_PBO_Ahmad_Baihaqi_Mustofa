@@ -5,6 +5,7 @@ class Kotak<T> {
   Kotak(this.isi);
 
   void tampilkan() {
+    // ignore: avoid_print
     print('Isi kotak: $isi (tipe: $T)');
   }
 }
